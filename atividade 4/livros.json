@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "Titulo": "O livro dos cinco anéis",
+        "Autor": "Miyamoto Musashi",
+        "Ano": 1645
+    },
+    {
+        "id": 2,
+        "Titulo": "O senhor dos anéis",
+        "Autor": "J.R.R. Tolkien",
+        "Ano": 1954
+    },
+    {
+        "id": 3,
+        "Titulo": "Supernatural",
+        "Autor": "Eric Kripke",
+        "Ano": 2005
+    },
+    {
+        "id": 4,
+        "Titulo": "O Chamado de Cthulhu",
+        "Autor": "H.P. Lovecraft",
+        "Ano": 1928
+    },
+    {
+        "id": 5,
+        "Titulo": "Mémorias do subsolo",
+        "Autor": "Fiódor Dostoiévski",
+        "Ano": 1864
+    }
+]

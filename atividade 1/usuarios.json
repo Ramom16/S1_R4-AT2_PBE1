@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nome": "Ramom",
+        "email": "ramomferreira@gmai.com"
+    },
+    {
+        "id": 2,
+        "nome": "Leonardo",
+        "email": "leozinhomario@gmail.com"
+    },
+    {
+        "id": 3,
+        "nome": "Zé felipe",
+        "email": "minhasmarias@gmail.com"
+    },
+    {
+        "id": 4,
+        "nome": "kojima",
+        "email": "metalgearGOTY@gmail.com"
+    },
+    {
+        "id": 5,
+        "nome": "alanzoka",
+        "email": "toponefrombrazil@gmail.com"
+    }
+]
